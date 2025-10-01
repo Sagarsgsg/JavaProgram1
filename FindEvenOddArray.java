@@ -1,0 +1,23 @@
+package Arrayss;
+
+public class FindEvenOddArray {
+
+	public static void main(String[] args) {
+		int[] arr = { 10, 15, 20, 25, 30, 67, 39, 40 };
+
+		System.out.println("Even numbers:");
+		for (int i=0;i<arr.length;i++) {
+			if (arr[i] % 2 == 0) {
+				System.out.print(arr[i]+ " ");
+			}
+		}
+
+		System.out.println("\nOdd numbers:");
+		for (int i=0;i<arr.length;i++) {
+			if (arr[i] % 2 != 0) {
+				System.out.print(arr[i] + " ");
+			}
+		}
+	}
+
+}
